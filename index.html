@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Kecamatan Kalibagor</title>
+
+  <link rel="stylesheet" href="index.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#beranda">
+        <span class="brand-script">Kecamatan</span>
+        <span class="brand-name">Kalibagor</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#beranda">Beranda</a>
+        <a class="nav-link" href="#layanan">Layanan</a>
+        <a class="nav-link" href="#sejarah">Sejarah</a>
+        <a class="nav-link" href="#visi-misi">Visi Misi</a>
+        <a class="nav-link" href="#peta">Peta</a>
+        <a class="nav-link" href="#tanya-arah">Tanya Arah</a>
+        <a class="nav-link" href="#tentang">Tentang Kami</a>
+      </nav>
+
+      <button class="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileNav" onclick="toggleMenu()">☰</button>
+    </div>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#beranda" onclick="closeMenu()">Beranda</a>
+      <a href="#layanan" onclick="closeMenu()">Layanan</a>
+      <a href="#sejarah" onclick="closeMenu()">Sejarah</a>
+      <a href="#visi-misi" onclick="closeMenu()">Visi Misi</a>
+      <a href="#peta" onclick="closeMenu()">Peta</a>
+      <a href="#tanya-arah" onclick="closeMenu()">Tanya Arah</a>
+      <a href="#tentang" onclick="closeMenu()">Tentang Kami</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="hero" id="beranda">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <p class="hero-kicker">Selamat Datang di Web Profil</p>
+      <h1 class="hero-title">KECAMATAN KALIBAGOR</h1>
+      <p class="hero-subtitle">
+        Portal informasi kecamatan: layanan, profil wilayah, agenda, dan peta lokasi penting.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#layanan">SELENGKAPNYA</a>
+        <a class="btn btn-ghost" href="#peta">LIHAT PETA</a>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#layanan" aria-label="Scroll ke bawah">⌄</a>
+  </main>
+
+  <!-- LAYANAN -->
+  <section class="section" id="layanan">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Informasi Layanan</h2>
+        <p class="section-subtitle">Beberapa layanan umum yang bisa diakses masyarakat.</p>
+      </div>
+
+      <div class="grid-4">
+  <article class="card layanan-card" onclick="showLayanan('surat')">
+    <div class="card-ico">🧾</div>
+    <h3>Administrasi Surat</h3>
+    <p>Surat pengantar dan keterangan administrasi : Seperti pengantar rt/rw, domisili, dan keterangan usaha</p>
+  </article>
+
+  <article class="card layanan-card" onclick="showLayanan('publik')">
+    <div class="card-ico">🏛️</div>
+    <h3>Pelayanan Publik</h3>
+    <p>Jam layanan, SOP, dan prosedur : Senin-Jumat (08.00-16.00), informasi pelayanan SOP, konsultasi administrasi</p>
+  </article>
+
+  <article class="card layanan-card" onclick="showLayanan('pengumuman')">
+    <div class="card-ico">📢</div>
+    <h3>Pengumuman</h3>
+    <p>Agenda dan pemberitahuan penting : Agenda kegiatan kecamatan, libur layanan, pemberitahuan resmi</p>
+  </article>
+
+  <article class="card layanan-card" onclick="showLayanan('wilayah')">
+    <div class="card-ico">📍</div>
+    <h3>Info Wilayah</h3>
+    <p>Data wilayah : Seperti : peta wilayah kecamatan kalibagor</p>
+  </article>
+</div>
+
+
+
+
+      <div class="callout">
+        <div>
+          <h3>Butuh bantuan cepat?</h3>
+          <p>Gunakan fitur <b>Tanya Arah</b> untuk membuka rute di Google Maps.</p>
+        </div>
+        <a class="btn btn-primary" href="#tanya-arah">Buka Tanya Arah</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEJARAH -->
+  <section class="section section-alt" id="sejarah">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Sejarah</h2>
+        <p class="section-subtitle">Kalibagor (Hanacaraka: ꦏꦭꦶꦧꦒꦺꦴꦂ ) adalah sebuah kecamatan di Kabupaten Banyumas, Provinsi Jawa Tengah, Indonesia. Kecamatan ini berjarak sekitar 10 Km dari Kota Purwokerto ke arah tenggara. Pusat pemerintahannya berada di Desa Kalibagor. Jumlah penduduk Kecamatan Kalibagor pada tahun 2023 adalah sebanyak 58.785 Jiwa terdiri dari 29.760 Laki-laki dan 29.025 Perempuan.
+Kalibagor berbatasan dengan Sokaraja di ujung utara dan Banyumas di bagian Selatan. Terdapat bekas pabrik gula peninggalan zaman Belanda yang terakhir beroperasi sekitar tahun 90an. Sekarang bekas pabrik gula Kalibagor mangkrak menyisakan puing-puing besi yang bernilai jual tinggi dan masih terus pelan-pelan dijarah orang-orang yang tidak bertanggung jawab.
+        </p>
+      </div>
+
+      <div class="panel two-col">
+        <div>
+          <h3 class="panel-title">Sejarah Singkat</h3>
+          <p class="muted">
+            Kecamatan Kalibagor berada di Kabupaten Banyumas dan berkembang sebagai wilayah yang
+            bertumpu pada aktivitas masyarakat, pelayanan publik, serta potensi ekonomi lokal.
+            Seiring waktu, tata kelola pemerintahan dan pelayanan terus ditingkatkan agar semakin
+            transparan, cepat, dan mudah diakses.
+          </p>
+          <p class="muted">
+            Halaman ini dapat kamu isi dengan narasi yang lebih detail dari sumber resmi
+            (buku profil, monografi, atau dokumen kecamatan).
+          </p>
+        </div>
+
+        <div class="stat-box">
+          <div class="stat">
+            <div class="stat-num">—</div>
+            <div class="stat-label">Desa/Kelurahan: Terdiri dari 12 Desa diantaranya : kalibagor,kalicupak kidul,kalicupak lor,kaliori,kalisogra wetan,karangdadap,pajerukan,pekaja,petir,srowot,suro,wlahar wetan</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">—</div>
+            <div class="stat-label">Luas Wilayah: 35,73 km</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">—</div>
+            <div class="stat-label">Penduduk: 58.785 jiwa</div>
+          </div>
+          <p class="note"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISI MISI -->
+  <section class="section" id="visi-misi">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Visi & Misi</h2>
+        <p class="section-subtitle">Arah pembangunan dan pelayanan Kecamatan Kalibagor.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="panel">
+          <h3 class="panel-title">Visi</h3>
+          <p class="muted">
+            Mewujudkan pelayanan publik yang <b>cepat, transparan, dan ramah</b> menuju kecamatan yang
+            maju, tertib, dan sejahtera.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3 class="panel-title">Misi</h3>
+          <ul class="list">
+            <li>Meningkatkan kualitas layanan administrasi dan informasi publik.</li>
+            <li>Mendorong partisipasi masyarakat dan sinergi pembangunan wilayah.</li>
+            <li>Penguatan tata kelola data, pengumuman, dan kanal layanan digital.</li>
+            <li>Memperkuat ketertiban, kebersihan, dan kenyamanan lingkungan.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PETA (DESA + KECAMATAN DALAM 1 INDEX) -->
+  <section class="section section-alt" id="peta">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Peta</h2>
+        <p class="section-subtitle">Peta Desa dan Peta Kecamatan dalam satu halaman.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="panel">
+          <div class="panel-top">
+            <h3 class="panel-title">Peta Desa (Wilayah Kalibagor)</h3>
+            <a class="btn btn-small btn-ghost" target="_blank" rel="noopener"
+               href="https://www.google.com/maps?q=Kalibagor+Banyumas">Buka Maps</a>
+          </div>
+          <div class="map-embed">
+            <iframe
+              src="qgis2web_2025_12_16-19_54_47_555665/index.html"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="">
+            </iframe>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-top">
+            <h3 class="panel-title">Peta Kecamatan (Kantor Kecamatan)</h3>
+            <a class="btn btn-small btn-ghost" target="_blank" rel="noopener"
+               href="https://www.google.com/maps?q=Kantor%20Kecamatan%20Kalibagor">Buka Maps</a>
+          </div>
+          <div class="map-embed">
+            <iframe
+              src="peta-kecamatan/index.html"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Peta Kecamatan Kalibagor">
+            </iframe>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TANYA ARAH -->
+  <section class="section" id="tanya-arah">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Tanya Arah</h2>
+        <p class="section-subtitle">Isi lokasi awal & tujuan, nanti langsung terbuka di Google Maps.</p>
+      </div>
+
+      <form class="panel form" id="form-rute">
+        <div class="form-row">
+          <div class="field">
+            <label for="dari">Dari</label>
+            <input id="dari" type="text" placeholder="Contoh: Rumah saya / Alamat awal" required />
+          </div>
+          <div class="field">
+            <label for="tujuan">Tujuan</label>
+            <input id="tujuan" type="text" placeholder="Contoh: Kantor Kecamatan Kalibagor" required />
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Cari Rute</button>
+          <p class="note">* Akan membuka tab baru Google Maps.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- TENTANG KAMI -->
+  <section class="section section-alt" id="tentang">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Tentang Kami</h2>
+        <p class="section-subtitle">Kontak layanan dan informasi singkat.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="panel">
+          <h3 class="panel-title">Profil Singkat</h3>
+          <p class="muted">
+            Website ini dibuat Elsa Putri Yuliana 24SA21A257(SI24-KIPK) sebagai media informasi Kecamatan Kalibagor: layanan, agenda, peta,
+            serta informasi publik agar mudah diakses masyarakat.
+          </p>
+          <div class="divider"></div>
+          <p class="muted">
+            Kamu bisa menambahkan struktur organisasi, lembaga desa, atau tautan layanan lainnya.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3 class="panel-title">Kontak Kami</h3>
+          <ul class="contact">
+            <li><span>📍</span><span>Alamat kantor kecamatan : Jl.Suwardjono No.64, Kalibagor, Banyumas</span></li>
+            <li><span>☎️</span><span>Kode Pos: 53191</span></li>
+            <li><span>☎️</span><span>Telepon: (0281) 6438031</span></li>
+            <li><span>✉️</span><span>Email: kalibagor@banyumaskab.go.id</span></li>
+            <li><span>🕒</span><span>Jam Layanan: Senin–Jumat (08.00-16.00)</span></li>
+          </ul>
+          <a class="btn btn-ghost btn-full" href="#top">Kembali ke Atas</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div class="footer-title">Kecamatan Kalibagor</div>
+        <div class="footer-sub">Portal layanan & informasi wilayah.</div>
+      </div>
+      <div class="footer-copy">© 2025 Kecamatan Kalibagor. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    function toggleMenu(){
+      const nav = document.getElementById("mobileNav");
+      const btn = document.querySelector(".menu-btn");
+      nav.classList.toggle("show");
+      btn?.setAttribute("aria-expanded", nav.classList.contains("show") ? "true" : "false");
+    }
+    function closeMenu(){
+      document.getElementById("mobileNav").classList.remove("show");
+      document.querySelector(".menu-btn")?.setAttribute("aria-expanded", "false");
+    }
+
+    // Tanya Arah -> Google Maps
+    document.getElementById("form-rute").addEventListener("submit", function(e){
+      e.preventDefault();
+      const dari = document.getElementById("dari").value.trim();
+      const tujuan = document.getElementById("tujuan").value.trim();
+      if(!dari || !tujuan){ alert("Isi dulu kolom Dari dan Tujuan ya."); return; }
+      const url = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(dari)}&destination=${encodeURIComponent(tujuan)}`;
+      window.open(url, "_blank");
+    });
+
+    // Active link on scroll
+    const sections = [...document.querySelectorAll("main.hero, section.section")];
+    const links = [...document.querySelectorAll(".nav-link")];
+
+    const obs = new IntersectionObserver((entries)=>{
+      const visible = entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+      if(!visible) return;
+      const id = visible.target.id || "beranda";
+      links.forEach(a => a.classList.toggle("active", a.getAttribute("href")==="#" + id));
+    }, { threshold: [0.35, 0.5, 0.7] });
+
+    sections.forEach(s => obs.observe(s));
+  </script>
+</body>
+</html>
